@@ -1,0 +1,39 @@
+name: Light a torch
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: profile-art
+
+jobs:
+  light:
+    if: github.event_name == 'workflow_dispatch' || github.event.issue.title == 'Light a torch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/torches.py
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DONE_FILE: ${{ runner.temp }}/done
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/wall.svg data/torches.json
+          git diff --cached --quiet || git commit -m "chore: light a torch [skip ci]"
+          git pull --rebase && git push
+      - name: Thank and close
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DONE_FILE: ${{ runner.temp }}/done
+        run: |
+          while read -r n || [ -n "$n" ]; do
+            [ -n "$n" ] && gh issue close "$n" --comment "Your torch is lit. It shows on the wall at https://github.com/anshul23102 within a few minutes. Thanks for stopping by."
+          done < "$DONE_FILE"
