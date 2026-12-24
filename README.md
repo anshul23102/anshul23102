@@ -9,25 +9,6 @@ Computer Science and Design at IIIT Delhi, class of 2027.
 <a href="https://linkedin.com/in/anshul-jain-ajx17"><b>LinkedIn</b></a> &nbsp;&nbsp;&nbsp; <a href="mailto:anshul23102@iiitd.ac.in"><b>Email</b></a> &nbsp;&nbsp;&nbsp; <a href="https://github.com/anshul23102/anshul23102/issues/new?title=Light+a+torch&body=Press+the+green+button+and+your+torch+goes+up+on+the+wall."><b>Light a torch</b></a>
 </p>
 
-<h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-newest-light.svg"><img src="assets/h-newest-dark.svg" alt="Newest work"></picture></h2>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/anshul23102/stare-decisis"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stare-still.webp"><img src="assets/stare.webp" width="100%" alt="Stare Decisis listing two documents that disagree, inside a slab of ice"></picture></a>
-<h3><a href="https://github.com/anshul23102/stare-decisis">Stare Decisis</a></h3>
-<p>Change a decision once, and every Confluence page and Jira ticket that repeats it follows. Contradict one in a new ticket and it asks you, within about 20 seconds, which one is right.</p>
-<p><sub>JavaScript, Atlassian Forge, Rovo agent, MCP<br>64 commits, built for Atlassian Codegeist 2026</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/anshul23102/blanket-run"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/blanket-still.webp"><img src="assets/blanket.webp" width="100%" alt="Blanket Run shelter map inside a slab of ice"></picture></a>
-<h3><a href="https://github.com/anshul23102/blanket-run">Blanket Run</a></h3>
-<p>Gets donated blankets to the Delhi night shelter that is out of them tonight. In a test on the live table, 50 volunteers raced for the last 10 bundles: exactly 10 won and stock ended at zero.</p>
-<p><sub>TypeScript, DynamoDB, Amazon Bedrock, Telegram bot<br>35 commits and 1,292 tests, built for AWS Winter Hacks 2026</sub></p>
-</td>
-</tr>
-</table>
-
 <h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-most-work-light.svg"><img src="assets/h-most-work-dark.svg" alt="Where most of the work went"></picture></h2>
 
 <table>
