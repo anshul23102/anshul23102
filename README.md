@@ -1,4 +1,4 @@
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/realm-hero-still.webp"><img src="assets/realm-hero.webp" width="100%" alt="Anshul Jain in gold letters standing on turning gears, on a carved map under a clockwork sun"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/realm-hero-still.webp"><img src="assets/realm-hero.webp" width="100%" alt="Anshul Jain in frosted steel letters among turning gears and torches, in a snowbound valley at night"></picture>
 
 <p align="center">
 I build AI systems that show their evidence, and I fix other people's software in between.<br>
@@ -11,7 +11,7 @@ Computer Science and Design at IIIT Delhi, class of 2027.
 
 <h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-kingdoms-light.svg"><img src="assets/h-kingdoms-dark.svg" alt="Five kingdoms"></picture></h2>
 
-<a href="https://github.com/anshul23102/vayusense"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/realm-vayusense-still.webp"><img src="assets/realm-vayusense.webp" width="100%" alt="A clockwork city of windmills rising from a map under a golden weather vane"></picture></a>
+<a href="https://github.com/anshul23102/vayusense"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/realm-vayusense-still.webp"><img src="assets/realm-vayusense.webp" width="100%" alt="A snowbound clockwork city of windmills under a turning weather vane"></picture></a>
 <h3><a href="https://github.com/anshul23102/vayusense">VayuSense</a></h3>
 <p><b>Know when the air is safe.</b></p>
 <p>Tells people in 36 Indian cities whether the air is safe right now, and how far to trust the answer. One agent gathers facts with tools; a second advises from WHO and CPCB guidelines.</p>
@@ -83,7 +83,7 @@ Computer Science and Design at IIIT Delhi, class of 2027.
 
 <h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-open-source-light.svg"><img src="assets/h-open-source-dark.svg" alt="Open source"></picture></h2>
 
-<img src="assets/skyline.svg" width="100%" alt="A year of contributions drawn as a city of stone and gold blocks, with the ten busiest days in red">
+<img src="assets/skyline.svg" width="100%" alt="A year of contributions drawn as a snowbound city, with the ten busiest days burning">
 
 I ranked #7 of 43,587 in GirlScript Summer of Code 2026, and I'm a project admin for Elite Summer of Code.
 

@@ -3,12 +3,13 @@
 One torch per person. Logins are the only visitor input used, and only if they match
 GitHub's own username format. Run by .github/workflows/torch.yml.
 """
-import json, os, pathlib, re, subprocess, sys
+import base64, json, os, pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 STATE = ROOT / "data/torches.json"
 FONT = (ROOT / "scripts/got-subset.b64").read_text().strip()
 TITLE, COLS, ROWS = "Light a torch", 25, 2
+WALL = {k: "data:image/webp;base64," + base64.b64encode((ROOT / f"assets/wall-{k}.webp").read_bytes()).decode() for k in ("unlit", "glow", "lit")}   # the same stone wall: dark, torchlit without flames, torchlit
 LOGIN = re.compile(r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})")
 
 
@@ -19,16 +20,11 @@ def gh(*a):
 def draw(lit):
     slots = COLS * ROWS
     shown = min(len(lit), slots)
-    g = []
-    for i in range(slots):
-        x, y = 88 + (i % COLS) * 51, 192 + (i // COLS) * 74
-        on = i < shown
-        g.append(f'<g transform="translate({x} {y})">' + (
-            f'<circle r="34" cy="-10" fill="url(#h)"/><g class="fl" style="animation-delay:-{i * 137 % 900}ms">'
-            '<path d="M0-34C9-20 11-12 8-5 6 1-6 1-8-5-11-13-3-20 0-34Z" fill="#ff8a2b"/>'
-            '<path d="M0-21C5-13 6-8 4-4 2 0-3 0-4-4-6-9-1-13 0-21Z" fill="#ffe2ad"/></g>' if on else
-            '<path d="M-6-3 0-9 6-3" fill="none" stroke="#7a6448" stroke-width="2"/>') +
-            f'<path d="M-5 0H5L2.5 20H-2.5Z" fill="{"#7a5233" if on else "#4a3a2a"}"/></g>')
+    at = [(88 + (i % COLS) * 51, 192 + (i // COLS) * 74) for i in range(shown)]
+    halo = "".join(f'<ellipse cx="{x}" cy="{y - 14}" rx="74" ry="66" fill="url(#h)"/>' for x, y in at)
+    slot = "".join(f'<rect x="{x - 25}" y="{y - 46}" width="50" height="72"/>' for x, y in at)
+    full = f'width="1400" height="330" href="'
+    fires = f'<g mask="url(#m)"><image class="fl" {full}{WALL["glow"]}"/></g><g clip-path="url(#s)"><image {full}{WALL["lit"]}"/></g>' if at else ""
     n = len(lit)
     names = []
     for who in reversed(lit):                       # newest first, as many as fit on the line
@@ -37,16 +33,13 @@ def draw(lit):
         names.append(who)
     last = "Newest: " + ", ".join(names) if names else "Nobody has lit one yet."
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 330" role="img" aria-label="{n} torches lit by visitors. {last}">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0d2234"/><stop offset="1" stop-color="#2b1a0f"/></linearGradient>
-<radialGradient id="h"><stop stop-color="#ff9a3d" stop-opacity=".55"/><stop offset="1" stop-color="#ff9a3d" stop-opacity="0"/></radialGradient></defs>
-<style>@font-face{{font-family:G;src:url(data:font/woff2;base64,{FONT})}}.n{{font:400 42px G,serif;fill:#f6d596}}.s{{font:400 20px G,serif;letter-spacing:.05em;word-spacing:.3em;fill:#d8bd94}}
-.fl{{transform-box:fill-box;transform-origin:50% 100%;animation:f .9s ease-in-out infinite alternate}}@keyframes f{{0%{{transform:scale(1,.9) skewX(-4deg)}}50%{{transform:scale(.92,1.1) skewX(3deg)}}100%{{transform:scale(1.05,.97) skewX(5deg)}}}}
+<defs><radialGradient id="h"><stop stop-color="#fff"/><stop offset=".42" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><clipPath id="c"><rect width="1400" height="330" rx="14"/></clipPath><clipPath id="s">{slot}</clipPath><mask id="m">{halo}</mask></defs>
+<style>@font-face{{font-family:G;src:url(data:font/woff2;base64,{FONT})}}.n{{font:400 42px G,serif;fill:#eef4f8}}.s{{font:400 20px G,serif;letter-spacing:.05em;word-spacing:.3em;fill:#b9c8d4}}
+.fl{{animation:f 1.7s ease-in-out infinite}}@keyframes f{{0%,100%{{opacity:1}}30%{{opacity:.8}}48%{{opacity:.96}}70%{{opacity:.74}}}}
 @media (prefers-reduced-motion:reduce){{.fl{{animation:none}}}}</style>
-<rect width="1400" height="330" rx="28" fill="url(#bg)"/>
-<path d="M0 150 210 118 330 152 520 122 700 156 905 120 1090 150 1260 124 1400 146V28A28 28 0 0 0 1372 0H28A28 28 0 0 0 0 28Z" fill="#1b2a36" opacity=".55"/>
+<g clip-path="url(#c)"><image width="1400" height="330" href="{WALL["unlit"]}"/>{fires}</g>
 <text class="n" x="60" y="72">{n} {"torch" if n == 1 else "torches"} lit</text>
-<text class="s" x="1340" y="68" text-anchor="end">{last}</text>
-{"".join(g)}</svg>'''
+<text class="s" x="1340" y="68" text-anchor="end">{last}</text></svg>'''
 
 
 lit = json.loads(STATE.read_text()) if STATE.exists() else []
