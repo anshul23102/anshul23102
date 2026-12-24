@@ -1,4 +1,4 @@
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/name-still.webp"><img src="assets/name.webp" width="100%" alt="Anshul Jain in glowing ice letters, with five of his projects floating behind"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/realm-hero-still.webp"><img src="assets/realm-hero.webp" width="100%" alt="Anshul Jain in gold letters standing on turning gears, on a carved map under a clockwork sun"></picture>
 
 <p align="center">
 I build AI systems that show their evidence, and I fix other people's software in between.<br>
@@ -9,61 +9,63 @@ Computer Science and Design at IIIT Delhi, class of 2027.
 <a href="https://linkedin.com/in/anshul-jain-ajx17"><b>LinkedIn</b></a> &nbsp;&nbsp;&nbsp; <a href="mailto:anshul23102@iiitd.ac.in"><b>Email</b></a> &nbsp;&nbsp;&nbsp; <a href="https://github.com/anshul23102/anshul23102/issues/new?title=Light+a+torch&body=Press+the+green+button+and+your+torch+goes+up+on+the+wall."><b>Light a torch</b></a>
 </p>
 
-<h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-most-work-light.svg"><img src="assets/h-most-work-dark.svg" alt="Where most of the work went"></picture></h2>
+<h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-kingdoms-light.svg"><img src="assets/h-kingdoms-dark.svg" alt="Five kingdoms"></picture></h2>
+
+<a href="https://github.com/anshul23102/vayusense"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/realm-vayusense-still.webp"><img src="assets/realm-vayusense.webp" width="100%" alt="A clockwork city of windmills rising from a map under a golden weather vane"></picture></a>
+<h3><a href="https://github.com/anshul23102/vayusense">VayuSense</a></h3>
+<p><b>Know when the air is safe.</b></p>
+<p>Tells people in 36 Indian cities whether the air is safe right now, and how far to trust the answer. One agent gathers facts with tools; a second advises from WHO and CPCB guidelines.</p>
+<p><img src="assets/stack-vayusense.svg" height="38" alt="Python, FastAPI, PyTorch, Google Cloud"></p>
+<p><sub>250 commits, built for Google Cloud Gen AI Academy APAC</sub></p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/anshul23102/vayusense"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/vayusense-still.webp"><img src="assets/vayusense.webp" width="100%" alt="VayuSense air quality dashboard inside a slab of ice"></picture></a>
-<h3><a href="https://github.com/anshul23102/vayusense">VayuSense</a></h3>
-<p>Tells people in 36 Indian cities whether the air is safe, and how far to trust the answer. One agent gathers facts with tools; a second advises from WHO and CPCB guidelines.</p>
-<p><sub>Python, FastAPI, Google ADK, Gemini, PyTorch, BigQuery ML, RAPIDS<br>250 commits, built for Google Cloud Gen AI Academy APAC</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/anshul23102/ai-incident-db"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/incident-still.webp"><img src="assets/incident.webp" width="100%" alt="Map of AI incidents across India inside a slab of ice"></picture></a>
-<h3><a href="https://github.com/anshul23102/ai-incident-db">AI Incident Database, India</a></h3>
-<p>A public record of AI harm across 28 states: deepfakes, voice cloning, fraud and election manipulation, with a map and a tracker of how governments responded.</p>
-<p><sub>JavaScript, D3.js<br>183 commits, B.Tech project at IIIT Delhi</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/anshul23102/sentinel"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/sentinel-still.webp"><img src="assets/sentinel.webp" width="100%" alt="Sentinel showing three endpoints failing together, inside a slab of ice"></picture></a>
+<a href="https://github.com/anshul23102/sentinel"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/realm-sentinel-still.webp"><img src="assets/realm-sentinel.webp" width="100%" alt="A clockwork watchtower sweeping its beam over nine small towers, one of them red"></picture></a>
 <h3><a href="https://github.com/anshul23102/sentinel">Sentinel</a></h3>
-<p>Learns how each API endpoint normally behaves, explains what broke, and names the failures it would miss. It flagged the faulty service in over 70% of 325 benchmark faults.</p>
-<p><sub>Python, FastAPI, PostgreSQL, Redis, React, scikit-learn<br>102 commits, first built for the Elite Coders hackathon</sub></p>
+<p><b>Catches silent API failures before your users do.</b></p>
+<p>Learns how each endpoint normally behaves, explains what broke, and names the failures it would miss. It flagged the faulty service in over 70% of 325 benchmark faults.</p>
+<p><img src="assets/stack-sentinel.svg" height="34" alt="Python, FastAPI, PostgreSQL, Redis, React, scikit-learn"></p>
+<p><sub>102 commits, first built for the Elite Coders hackathon</sub></p>
 </td>
 <td width="50%" valign="top">
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/walkers-still.webp"><img src="assets/walkers.webp" width="100%" alt="A sword and a torch on moonlit snow, in-game view from White Walkers"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/realm-walkers-still.webp"><img src="assets/realm-walkers.webp" width="100%" alt="A sword planted in snow between two torches, in front of a wall of ice"></picture>
 <h3>White Walkers: The Long Night</h3>
-<p>A VR sword-and-fire game for Meta Quest 2. Swings need real speed and edge, parries stagger, and frost creeps over your view as your torch dies. 44 walkers, about 90 C# scripts.</p>
-<p><sub>Unity 6, C#, OpenXR, Blender<br>95 commits, private repo</sub></p>
+<p><b>Your torch is dying. Swing anyway.</b></p>
+<p>A VR sword-and-fire game for Meta Quest 2. Swings need real speed and edge, parries stagger, and frost creeps over your view as the light goes. 44 walkers, about 90 C# scripts.</p>
+<p><img src="assets/stack-walkers.svg" height="34" alt="Unity, C#, Blender"></p>
+<p><sub>95 commits, private repo</sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/anshul23102/hearth-alexa-mcp"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hearth-still.webp"><img src="assets/hearth.webp" width="100%" alt="Hearth announcing a pressure cooker recall, inside a slab of ice"></picture></a>
-<h3><a href="https://github.com/anshul23102/hearth-alexa-mcp">Hearth</a></h3>
-<p>An Alexa+ add-on that tells a household when a product they own is recalled. It cannot spend their money without a code that only the person can see.</p>
-<p><sub>TypeScript, MCP, OAuth 2.1, SQLite, Amazon Bedrock<br>54 commits and 142 tests, built for the Amazon Developer Hackathon</sub></p>
+<a href="https://github.com/anshul23102/agentshield"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/realm-agentshield-still.webp"><img src="assets/realm-agentshield.webp" width="100%" alt="Burning arrows breaking on a great shield in front of a castle gate"></picture></a>
+<h3><a href="https://github.com/anshul23102/agentshield">AgentShield</a></h3>
+<p><b>See what a text is really telling your AI.</b></p>
+<p>Checks what an AI agent reads, the tools it calls and what it says back. On an unseen public dataset it flags 71% of attacks, up from 14%, with 1.3% false alarms.</p>
+<p><img src="assets/stack-agentshield.svg" height="34" alt="Python, FastAPI, PyTorch"></p>
+<p><sub>46 commits and 423 tests, built for Microsoft Build AI 2026</sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/anshul23102/agentshield"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/agentshield-still.webp"><img src="assets/agentshield.webp" width="100%" alt="AgentShield text scanner inside a slab of ice"></picture></a>
-<h3><a href="https://github.com/anshul23102/agentshield">AgentShield</a></h3>
-<p>Checks what an AI agent reads, the tools it calls and what it says back. On an unseen public dataset it flags 71% of attacks, up from 14%, with 1.3% false alarms.</p>
-<p><sub>Python, FastAPI, PyTorch, ONNX Runtime, Presidio<br>46 commits and 423 tests, built for Microsoft Build AI 2026</sub></p>
+<a href="https://github.com/anshul23102/ai-careerforge"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/realm-careerforge-still.webp"><img src="assets/realm-careerforge.webp" width="100%" alt="A hammer striking hot steel on an anvil in front of a lit forge"></picture></a>
+<h3><a href="https://github.com/anshul23102/ai-careerforge">AI CareerForge</a></h3>
+<p><b>Know if you are ready before the interview.</b></p>
+<p>Checks your resume and GitHub against a real job, shows the gaps, then runs a mock interview and grades the answers.</p>
+<p><img src="assets/stack-careerforge.svg" height="34" alt="Next.js, TypeScript, MongoDB, Tailwind CSS"></p>
+<p><sub>58 commits and 250 tests, 3rd in India at the UnsaidTalks hackathon</sub></p>
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>Seven more projects</b></summary>
+<summary><b>Eight more projects</b></summary>
 <br>
 
 | Project | What it does | Built with |
 |---|---|---|
+| [AI Incident Database, India](https://github.com/anshul23102/ai-incident-db) | Maps AI harm across 28 Indian states and tracks how governments responded (B.Tech project) | JavaScript, D3.js |
+| [Hearth](https://github.com/anshul23102/hearth-alexa-mcp) | Alexa+ add-on that tells a household when a product they own is recalled | TypeScript, MCP, Amazon Bedrock |
 | [ARGUS](https://github.com/anshul23102/argus-energy-resilience) | Simulates how a blocked shipping lane hits India's oil supply, then drafts the procurement response | FastAPI, Next.js, deck.gl |
-| [AI CareerForge](https://github.com/anshul23102/ai-careerforge) | Checks a resume and GitHub against a job, then runs and grades an interview | Next.js, TypeScript, MongoDB |
 | SaarthiScore (private) | Scores small businesses that have no credit history, from GST, UPI and utility data | Python, FastAPI |
 | [Redrob Ranker](https://github.com/anshul23102/redrob-candidate-ranker) | Ranks 100,000 candidates in 12 seconds on a CPU, offline, with a reason for each | Python, MiniLM |
 | [Promo Finder](https://github.com/anshul23102/promo-finder) | Finds the 20 to 60 seconds of a screenplay worth turning into a promo | Python, Pyodide |
@@ -72,9 +74,16 @@ Computer Science and Design at IIIT Delhi, class of 2027.
 
 </details>
 
+<h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-skills-light.svg"><img src="assets/h-skills-dark.svg" alt="Skills"></picture></h2>
+
+<p><b>Programming languages</b><br><img src="assets/skills-languages.svg" alt="Java, Python, C++, C, R, JavaScript, TypeScript"></p>
+<p><b>Frontend</b><br><img src="assets/skills-frontend.svg" alt="React, HTML, CSS, Redux, Tailwind CSS, styled-components, Flutter, Figma, Vite"></p>
+<p><b>Backend and databases</b><br><img src="assets/skills-backend.svg" alt="Node.js, FastAPI, Flask, MySQL, SQLite, MongoDB, PostgreSQL, Redis, Firebase"></p>
+<p><b>DevOps and tools</b><br><img src="assets/skills-tools.svg" alt="Git, GitHub, Docker, Linux, VS Code, IntelliJ IDEA, Gradle"></p>
+
 <h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-open-source-light.svg"><img src="assets/h-open-source-dark.svg" alt="Open source"></picture></h2>
 
-<img src="assets/skyline.svg" width="100%" alt="A year of contributions drawn as a city of ice blocks, with the ten busiest days in orange">
+<img src="assets/skyline.svg" width="100%" alt="A year of contributions drawn as a city of stone and gold blocks, with the ten busiest days in red">
 
 I ranked #7 of 43,587 in GirlScript Summer of Code 2026, and I'm a project admin for Elite Summer of Code.
 
@@ -95,6 +104,6 @@ I ranked #7 of 43,587 in GirlScript Summer of Code 2026, and I'm a project admin
 
 <h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-torch-light.svg"><img src="assets/h-torch-dark.svg" alt="Leave a light on"></picture></h2>
 
-<a href="https://github.com/anshul23102/anshul23102/issues/new?title=Light+a+torch&body=Press+the+green+button+and+your+torch+goes+up+on+the+wall."><img src="assets/wall.svg" width="100%" alt="A wall of ice with a torch for every visitor who lit one"></a>
+<a href="https://github.com/anshul23102/anshul23102/issues/new?title=Light+a+torch&body=Press+the+green+button+and+your+torch+goes+up+on+the+wall."><img src="assets/wall.svg" width="100%" alt="A night wall with a torch for every visitor who lit one"></a>
 
 Click the wall and submit the issue it opens. A workflow lights your torch and adds your name.

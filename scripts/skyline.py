@@ -1,4 +1,4 @@
-"""Draws the last year of contributions as an isometric city of ice (assets/skyline.svg).
+"""Draws the last year of contributions as an isometric city of stone and gold (assets/skyline.svg).
 
 Standard library only. Needs GITHUB_TOKEN. Run daily by .github/workflows/glacier.yml.
 """
@@ -42,16 +42,16 @@ for w, d, n in sorted(days, key=lambda t: (t[0] + t[1], t[0])):
                f'<polygon class="u" points="{pts((x-a,y-h),(x,y-b-h),(x+a,y-h),(x,y+b-h))}"/></g>')
 
 svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{cal['totalContributions']:,} contributions in the last year and {merged:,} pull requests merged into other people's repositories">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0d3247"/><stop offset="1" stop-color="#061722"/></linearGradient>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0d2234"/><stop offset="1" stop-color="#2b1a0f"/></linearGradient>
 <radialGradient id="glow"><stop stop-color="#ff8c32" stop-opacity=".34"/><stop offset="1" stop-color="#ff8c32" stop-opacity="0"/></radialGradient></defs>
 <style>@font-face{{font-family:G;src:url(data:font/woff2;base64,{FONT})}}
-.n{{font:400 66px G,serif;fill:#e4f6fd}}.s{{font:400 20px G,serif;letter-spacing:.05em;word-spacing:.3em;fill:#a8d3e4}}
+.n{{font:400 66px G,serif;fill:#f6d596}}.s{{font:400 20px G,serif;letter-spacing:.05em;word-spacing:.3em;fill:#d8bd94}}
 .t{{transform-box:fill-box;transform-origin:50% 100%;animation:up .9s cubic-bezier(.2,.9,.3,1.15) backwards}}@keyframes up{{from{{transform:scaleY(.2)}}}}
-.e .l{{fill:#0b2a3b}}.e .r{{fill:#0a2433}}.e .u{{fill:#12394d}}
-.a .l{{fill:#1c5a75}}.a .r{{fill:#154a62}}.a .u{{fill:#3d8dab}}
-.b .l{{fill:#3286a6}}.b .r{{fill:#236d8b}}.b .u{{fill:#78c6e0}}
-.c .l{{fill:#62b6d3}}.c .r{{fill:#4197b7}}.c .u{{fill:#d3f1fb}}
-.f .l{{fill:#e8792b}}.f .r{{fill:#b9561a}}.f .u{{fill:#ffd9a3}}
+.e .l{{fill:#2a2a2c}}.e .r{{fill:#232326}}.e .u{{fill:#3a3835}}
+.a .l{{fill:#6b4c2c}}.a .r{{fill:#4f3720}}.a .u{{fill:#94703f}}
+.b .l{{fill:#a8763c}}.b .r{{fill:#7d5528}}.b .u{{fill:#d6a45c}}
+.c .l{{fill:#dcae66}}.c .r{{fill:#b08040}}.c .u{{fill:#ffe6b0}}
+.f .l{{fill:#ff5a1f}}.f .r{{fill:#c4380f}}.f .u{{fill:#ffc37a}}
 @media (prefers-reduced-motion:reduce){{.t{{animation:none}}}}</style>
 <rect width="{W}" height="{H}" rx="28" fill="url(#bg)"/><ellipse cx="1050" cy="470" rx="420" ry="190" fill="url(#glow)"/>
 {"".join(out)}

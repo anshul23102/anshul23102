@@ -27,8 +27,8 @@ def draw(lit):
             f'<circle r="34" cy="-10" fill="url(#h)"/><g class="fl" style="animation-delay:-{i * 137 % 900}ms">'
             '<path d="M0-34C9-20 11-12 8-5 6 1-6 1-8-5-11-13-3-20 0-34Z" fill="#ff8a2b"/>'
             '<path d="M0-21C5-13 6-8 4-4 2 0-3 0-4-4-6-9-1-13 0-21Z" fill="#ffe2ad"/></g>' if on else
-            '<path d="M-6-3 0-9 6-3" fill="none" stroke="#3a7c97" stroke-width="2"/>') +
-            f'<path d="M-5 0H5L2.5 20H-2.5Z" fill="{"#7a5233" if on else "#235167"}"/></g>')
+            '<path d="M-6-3 0-9 6-3" fill="none" stroke="#7a6448" stroke-width="2"/>') +
+            f'<path d="M-5 0H5L2.5 20H-2.5Z" fill="{"#7a5233" if on else "#4a3a2a"}"/></g>')
     n = len(lit)
     names = []
     for who in reversed(lit):                       # newest first, as many as fit on the line
@@ -37,13 +37,13 @@ def draw(lit):
         names.append(who)
     last = "Newest: " + ", ".join(names) if names else "Nobody has lit one yet."
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 330" role="img" aria-label="{n} torches lit by visitors. {last}">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1a5067"/><stop offset="1" stop-color="#08202e"/></linearGradient>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0d2234"/><stop offset="1" stop-color="#2b1a0f"/></linearGradient>
 <radialGradient id="h"><stop stop-color="#ff9a3d" stop-opacity=".55"/><stop offset="1" stop-color="#ff9a3d" stop-opacity="0"/></radialGradient></defs>
-<style>@font-face{{font-family:G;src:url(data:font/woff2;base64,{FONT})}}.n{{font:400 42px G,serif;fill:#e4f6fd}}.s{{font:400 20px G,serif;letter-spacing:.05em;word-spacing:.3em;fill:#b5dbe9}}
+<style>@font-face{{font-family:G;src:url(data:font/woff2;base64,{FONT})}}.n{{font:400 42px G,serif;fill:#f6d596}}.s{{font:400 20px G,serif;letter-spacing:.05em;word-spacing:.3em;fill:#d8bd94}}
 .fl{{transform-box:fill-box;transform-origin:50% 100%;animation:f .9s ease-in-out infinite alternate}}@keyframes f{{0%{{transform:scale(1,.9) skewX(-4deg)}}50%{{transform:scale(.92,1.1) skewX(3deg)}}100%{{transform:scale(1.05,.97) skewX(5deg)}}}}
 @media (prefers-reduced-motion:reduce){{.fl{{animation:none}}}}</style>
 <rect width="1400" height="330" rx="28" fill="url(#bg)"/>
-<path d="M0 150 210 118 330 152 520 122 700 156 905 120 1090 150 1260 124 1400 146V28A28 28 0 0 0 1372 0H28A28 28 0 0 0 0 28Z" fill="#0b2a3b" opacity=".55"/>
+<path d="M0 150 210 118 330 152 520 122 700 156 905 120 1090 150 1260 124 1400 146V28A28 28 0 0 0 1372 0H28A28 28 0 0 0 0 28Z" fill="#1b2a36" opacity=".55"/>
 <text class="n" x="60" y="72">{n} {"torch" if n == 1 else "torches"} lit</text>
 <text class="s" x="1340" y="68" text-anchor="end">{last}</text>
 {"".join(g)}</svg>'''
