@@ -1,4 +1,4 @@
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp"><img src="assets/hero.webp" width="100%" alt="Anshul Jain in glowing ice letters, with five of his projects floating behind"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/name-still.webp"><img src="assets/name.webp" width="100%" alt="Anshul Jain in glowing ice letters, with five of his projects floating behind"></picture>
 
 <p align="center">
 I build AI systems that show their evidence, and I fix other people's software in between.<br>
@@ -9,7 +9,7 @@ Computer Science and Design at IIIT Delhi, class of 2027.
 <a href="https://linkedin.com/in/anshul-jain-ajx17"><b>LinkedIn</b></a> &nbsp;&nbsp;&nbsp; <a href="mailto:anshul23102@iiitd.ac.in"><b>Email</b></a> &nbsp;&nbsp;&nbsp; <a href="https://github.com/anshul23102/anshul23102/issues/new?title=Light+a+torch&body=Press+the+green+button+and+your+torch+goes+up+on+the+wall."><b>Light a torch</b></a>
 </p>
 
-## Newest work
+<h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-newest-light.svg"><img src="assets/h-newest-dark.svg" alt="Newest work"></picture></h2>
 
 <table>
 <tr>
@@ -28,7 +28,7 @@ Computer Science and Design at IIIT Delhi, class of 2027.
 </tr>
 </table>
 
-## Where most of the work went
+<h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-most-work-light.svg"><img src="assets/h-most-work-dark.svg" alt="Where most of the work went"></picture></h2>
 
 <table>
 <tr>
@@ -91,7 +91,7 @@ Computer Science and Design at IIIT Delhi, class of 2027.
 
 </details>
 
-## Open source
+<h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-open-source-light.svg"><img src="assets/h-open-source-dark.svg" alt="Open source"></picture></h2>
 
 <img src="assets/skyline.svg" width="100%" alt="A year of contributions drawn as a city of ice blocks, with the ten busiest days in orange">
 
@@ -105,14 +105,14 @@ I ranked #7 of 43,587 in GirlScript Summer of Code 2026, and I'm a project admin
 | [devtrack](https://github.com/Priyanshu-byte-coder/devtrack/pulls?q=is%3Apr+is%3Amerged+author%3Aanshul23102) | Developer productivity dashboard | 8 |
 | [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger/pulls?q=is%3Apr+is%3Amerged+author%3Aanshul23102) | CNCF distributed tracing, in Go | 1 |
 
-## Recognition
+<h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-recognition-light.svg"><img src="assets/h-recognition-dark.svg" alt="Recognition"></picture></h2>
 
 - **Flipkart GRiD 8.0**, national semi-finalist
 - **UnsaidTalks AI CareerForge hackathon**, 3rd in India
 - **Google Cloud Gen AI Academy APAC 2026**, Elite Club member
 - **Adobe India Hackathon**, top 5% of 80,000 teams in round 1
 
-## Leave a light on
+<h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-torch-light.svg"><img src="assets/h-torch-dark.svg" alt="Leave a light on"></picture></h2>
 
 <a href="https://github.com/anshul23102/anshul23102/issues/new?title=Light+a+torch&body=Press+the+green+button+and+your+torch+goes+up+on+the+wall."><img src="assets/wall.svg" width="100%" alt="A wall of ice with a torch for every visitor who lit one"></a>
 

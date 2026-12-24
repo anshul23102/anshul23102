@@ -7,7 +7,7 @@ import json, os, pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 STATE = ROOT / "data/torches.json"
-FONT = (ROOT / "scripts/unbounded-subset.b64").read_text().strip()
+FONT = (ROOT / "scripts/got-subset.b64").read_text().strip()
 TITLE, COLS, ROWS = "Light a torch", 25, 2
 LOGIN = re.compile(r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})")
 
@@ -30,11 +30,16 @@ def draw(lit):
             '<path d="M-6-3 0-9 6-3" fill="none" stroke="#3a7c97" stroke-width="2"/>') +
             f'<path d="M-5 0H5L2.5 20H-2.5Z" fill="{"#7a5233" if on else "#235167"}"/></g>')
     n = len(lit)
-    last = "Newest: " + ", ".join(lit[-5:][::-1]) if lit else "Nobody has lit one yet."
+    names = []
+    for who in reversed(lit):                       # newest first, as many as fit on the line
+        if names and len(", ".join([*names, who])) > 38:
+            break
+        names.append(who)
+    last = "Newest: " + ", ".join(names) if names else "Nobody has lit one yet."
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 330" role="img" aria-label="{n} torches lit by visitors. {last}">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1a5067"/><stop offset="1" stop-color="#08202e"/></linearGradient>
 <radialGradient id="h"><stop stop-color="#ff9a3d" stop-opacity=".55"/><stop offset="1" stop-color="#ff9a3d" stop-opacity="0"/></radialGradient></defs>
-<style>@font-face{{font-family:U;src:url(data:font/woff2;base64,{FONT})}}.n{{font:800 44px U,sans-serif;fill:#e4f6fd}}.s{{font:400 23px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#b5dbe9}}
+<style>@font-face{{font-family:G;src:url(data:font/woff2;base64,{FONT})}}.n{{font:400 42px G,serif;fill:#e4f6fd}}.s{{font:400 20px G,serif;letter-spacing:.05em;word-spacing:.3em;fill:#b5dbe9}}
 .fl{{transform-box:fill-box;transform-origin:50% 100%;animation:f .9s ease-in-out infinite alternate}}@keyframes f{{0%{{transform:scale(1,.9) skewX(-4deg)}}50%{{transform:scale(.92,1.1) skewX(3deg)}}100%{{transform:scale(1.05,.97) skewX(5deg)}}}}
 @media (prefers-reduced-motion:reduce){{.fl{{animation:none}}}}</style>
 <rect width="1400" height="330" rx="28" fill="url(#bg)"/>
