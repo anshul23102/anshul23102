@@ -1,4 +1,4 @@
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/winter-hero-still.webp"><img src="assets/winter-hero-still.webp" width="100%" alt="Anshul Jain in frosted steel letters among turning gears and torches, in a snowbound valley at night"></picture>
+<img src="assets/header.webp" width="100%" alt="Anshul Jain in steel letters among gears and torches, in a snowbound valley at night">
 
 <p align="center">
 I build AI systems that show their evidence, and I fix other people's software in between.<br>
@@ -11,7 +11,7 @@ Computer Science and Design at IIIT Delhi, class of 2027.
 
 <h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/h-kingdoms-light.svg"><img src="assets/h-kingdoms-dark.svg" alt="Five kingdoms"></picture></h2>
 
-<a href="https://github.com/anshul23102/vayusense"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/winter-vayusense-still.webp"><img src="assets/winter-vayusense-still.webp" width="100%" alt="A snowbound clockwork city of windmills under a turning weather vane"></picture></a>
+<a href="https://github.com/anshul23102/vayusense"><img src="assets/shot-vayusense.webp" width="100%" alt="VayuSense dashboard: Delhi at an air quality index of 358, very poor, with 36 cities listed worst first"></a>
 <h3><a href="https://github.com/anshul23102/vayusense">VayuSense</a></h3>
 <p><b>Know when the air is safe.</b></p>
 <p>Tells people in 36 Indian cities whether the air is safe right now, and how far to trust the answer. One agent gathers facts with tools; a second advises from WHO and CPCB guidelines.</p>
@@ -21,7 +21,7 @@ Computer Science and Design at IIIT Delhi, class of 2027.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/anshul23102/sentinel"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/winter-sentinel-still.webp"><img src="assets/winter-sentinel-still.webp" width="100%" alt="A clockwork watchtower sweeping its beam over nine small towers, one of them red"></picture></a>
+<a href="https://github.com/anshul23102/sentinel"><img src="assets/shot-sentinel.webp" width="100%" alt="Sentinel home page: a wheel of endpoints showing which failures would be noticed"></a>
 <h3><a href="https://github.com/anshul23102/sentinel">Sentinel</a></h3>
 <p><b>Catches silent API failures before your users do.</b></p>
 <p>Learns how each endpoint normally behaves, explains what broke, and names the failures it would miss. It flagged the faulty service in over 70% of 325 benchmark faults.</p>
@@ -29,7 +29,7 @@ Computer Science and Design at IIIT Delhi, class of 2027.
 <p><sub>102 commits, first built for the Elite Coders hackathon</sub></p>
 </td>
 <td width="50%" valign="top">
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/winter-walkers-still.webp"><img src="assets/winter-walkers-still.webp" width="100%" alt="A sword planted in snow between two torches, in front of a wall of ice"></picture>
+<img src="assets/shot-walkers.webp" width="100%" alt="White Walkers title screen: a burning sword in the snow at night">
 <h3>White Walkers: The Long Night</h3>
 <p><b>Your torch is dying. Swing anyway.</b></p>
 <p>A VR sword-and-fire game for Meta Quest 2. Swings need real speed and edge, parries stagger, and frost creeps over your view as the light goes. 44 walkers, about 90 C# scripts.</p>
@@ -39,7 +39,7 @@ Computer Science and Design at IIIT Delhi, class of 2027.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/anshul23102/agentshield"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/winter-agentshield-still.webp"><img src="assets/winter-agentshield-still.webp" width="100%" alt="Burning arrows breaking on a great shield in front of a castle gate"></picture></a>
+<a href="https://github.com/anshul23102/agentshield"><img src="assets/shot-agentshield.webp" width="100%" alt="AgentShield scanning a contract, with the hostile sentence picked out in red"></a>
 <h3><a href="https://github.com/anshul23102/agentshield">AgentShield</a></h3>
 <p><b>See what a text is really telling your AI.</b></p>
 <p>Checks what an AI agent reads, the tools it calls and what it says back. On an unseen public dataset it flags 71% of attacks, up from 14%, with 1.3% false alarms.</p>
@@ -47,7 +47,7 @@ Computer Science and Design at IIIT Delhi, class of 2027.
 <p><sub>46 commits and 423 tests, built for Microsoft Build AI 2026</sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/anshul23102/ai-careerforge"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/winter-careerforge-still.webp"><img src="assets/winter-careerforge-still.webp" width="100%" alt="A hammer striking hot steel on an anvil in front of a lit forge"></picture></a>
+<a href="https://github.com/anshul23102/ai-careerforge"><img src="assets/shot-careerforge.webp" width="100%" alt="AI CareerForge sample report with a readiness score of 62 out of 100"></a>
 <h3><a href="https://github.com/anshul23102/ai-careerforge">AI CareerForge</a></h3>
 <p><b>Know if you are ready before the interview.</b></p>
 <p>Checks your resume and GitHub against a real job, shows the gaps, then runs a mock interview and grades the answers.</p>
